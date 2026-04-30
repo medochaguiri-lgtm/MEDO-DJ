@@ -1,0 +1,11 @@
+M3U 👇
+ 
+http://pure.ottpro2.org:8789/get.php?username=HBNS2222&password=YUSUF099&type=m3u_plus
+ 
+Xtream 👇
+ 
+URL: http://pure.ottpro2.org:8789
+username=HBNS2222
+password=YUSUF099
+ 
+M3U 👇
